@@ -1,0 +1,7 @@
+node_modules
+dist
+frames
+shots*
+qa/*.png
+vendor/
+.DS_Store
